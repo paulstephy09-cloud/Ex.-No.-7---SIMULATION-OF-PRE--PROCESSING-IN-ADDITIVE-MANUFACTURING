@@ -43,10 +43,13 @@
 ![123_2](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/c071a941-e5b4-4b31-af63-5f9fe08cd0fb)
 ![123_3](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/ebb3a944-eeb0-45e8-9841-d58997840c54)
 
-## Output:
+## Output:<img width="1212" height="632" alt="Screenshot 2026-12-11 100343" src="https://github.com/user-attachments/assets/c7d717ad-9954-4261-9d15-66057cb99a7c" />
+<img width="1205" height="648" alt="Screenshot 2026-12-11 100320" src="https://github.com/user-attachments/assets/4b9aa92f-79bf-4cf7-8902-7cc168f2a968" />
+<img width="1256" height="682" alt="Screenshot 2026-12-11 100306" src="https://github.com/user-attachments/assets/900575b3-3f7a-4ccf-b967-16dec284779f" />
 
-### Name:
-### Register Number:
+
+### Name:STEPHY PAUL
+### Register Number:26009610
 
 ## Result: 
 ### Thus the simulation on the Preprocessing in additive manufacturing is completed.
